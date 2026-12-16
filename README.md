@@ -141,10 +141,10 @@ cargo clippy --all-targets --all-features -- -D warnings
 cargo test --all-features
 ```
 
-The suite covers the curated list, pinned outputs, minima filtering, custom
-`.dic` parsing, zero-offset trimming, duplicate overrides, `^^hh` escapes,
-Unicode character-index handling, multi-character hyphens, error paths and
-doctests.
+The suite covers the curated list, pinned outputs, minima filtering (including
+zero minima), custom `.dic` parsing with CRLF and ignored header minima,
+zero-offset trimming, duplicate overrides, `^^hh` escapes, Unicode
+character-index handling, multi-character hyphens, error paths and doctests.
 
 ## License
 
