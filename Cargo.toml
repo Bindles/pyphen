@@ -1,0 +1,16 @@
+[package]
+name = "pyphen"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Liang hyphenation patterns and dictionary parsing shaped like pyphen."
+repository = "https://github.com/Bindles/pyphen"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/pyphen"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+thiserror = { version = "2" }
